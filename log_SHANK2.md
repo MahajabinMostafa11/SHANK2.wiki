@@ -21,3 +21,11 @@ Chronological record of wiki activity.
 - Documented the three fields in SCHEMA_SHANK2.md's Required Fields and the Ingest checklist
 - Threaded a `--mondo` flag through wiki/init-wiki.sh and scripts/adopt.sh so future wiki creations can seed this grounding at init time
 - Added scripts/kg/local-context.jsonld and a build-graph.py merge step so the KG pipeline resolves `mondo:`/`timestamp:` to typed IRIs/literals
+
+## [2026-08-18] ingest | First ingest: gene/disease entities + 4 literature-theme pages
+- by: Mahajabin Mostafa via claude-code
+- Read raw sources/publications_shank2.json (196 publications, 1999-2026, all tagged SHANK2, none excluded/flagged)
+- Created SHANK2 (gene entity) and SHANK2-Related-Neurodevelopmental-Disorder (disease entity, mondo: "MONDO:0013265")
+- Created Publications-Corpus-SHANK2 (source-summary) plus 4 concept pages covering the corpus's highest-citation themes: SHANK2-Human-Genetics-CNV, Shank2-Mutant-Mouse-Models, SHANK-Synaptic-Scaffolding, SHANK-Family-Neuropsychiatric-Spectrum
+- Updated index_SHANK2.md and Home_SHANK2.md's Categories section with cross-references to all 6 new pages
+- Coverage note: this pass covers ~25 of 196 records (citation-weighted); full-corpus review is a follow-on ingest target
