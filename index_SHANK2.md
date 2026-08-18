@@ -2,7 +2,7 @@
 type: index
 up: "[[Home_SHANK2]]"
 created: "2026-08-18"
-timestamp: "2026-08-18T11:31:15Z"
+timestamp: "2026-08-18T11:52:55Z"
 ---
 
 # Index — SHANK2
@@ -11,6 +11,7 @@ Catalog of all wiki pages, organized by category.
 
 ## Overview
 - [Home](Home_SHANK2) — Project summary and navigation
+- [Log](log_SHANK2) — Chronological record of wiki activity
 - [Schema](SCHEMA_SHANK2) — Wiki conventions and maintenance workflows
 - [Edge Types](Edge-Types) — Typed-edge predicate vocabulary
 
@@ -26,5 +27,6 @@ Catalog of all wiki pages, organized by category.
 - [Shank2-Mutant Mouse Models](Shank2-Mutant-Mouse-Models) — Behavioral, cerebellar, and vocal-communication phenotypes
 - [SHANK / ProSAP Synaptic Scaffolding](SHANK-Synaptic-Scaffolding) — Molecular mechanism, zinc dependence
 - [SHANK Family in the Broader Neuropsychiatric Spectrum](SHANK-Family-Neuropsychiatric-Spectrum) — SHANK1/3 comparisons, psychosis/bipolar cross-disorder findings
+- [NMDA-Receptor-Mediated Rescue](NMDA-Receptor-Mediated-Rescue) — Cross-cutting mechanism: pharmacological NMDAR restoration rescues Shank2-mutant social-behavior deficits
 
 <!-- Add pages here as the wiki grows -->

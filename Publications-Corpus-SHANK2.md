@@ -1,10 +1,10 @@
 ---
 type: source-summary
 up: "[[Home_SHANK2]]"
-related: ["[[SHANK2]]", "[[SHANK2-Related-Neurodevelopmental-Disorder]]"]
+related: ["[[SHANK2]]", "[[SHANK2-Related-Neurodevelopmental-Disorder]]", "[[NMDA-Receptor-Mediated-Rescue]]"]
 tags: [corpus, literature, bibliometrics]
 created: "2026-08-18"
-timestamp: "2026-08-18T11:31:15Z"
+timestamp: "2026-08-18T11:52:55Z"
 ---
 
 # Publications Corpus — SHANK2
@@ -30,8 +30,10 @@ The corpus's most-cited records cluster into three recurring themes, each broken
 | Molecular mechanism: SHANK/ProSAP postsynaptic scaffold assembly, zinc dependence | [[SHANK-Synaptic-Scaffolding]] | SHANK proteins: roles at the synapse and in autism spectrum disorder, 2017, DOI:10.1038/nrn.2016.183 |
 | Broader SHANK1/2/3 neuropsychiatric genetics context | [[SHANK-Family-Neuropsychiatric-Spectrum]] | The emerging role of SHANK genes in neuropsychiatric disorders, 2014, DOI:10.1002/dneu.22128 |
 
+A cross-cutting mechanism spanning the mouse-model and scaffolding themes has its own page: [[NMDA-Receptor-Mediated-Rescue]] (pharmacological restoration of NMDA receptor function rescues Shank2-mutant social-behavior deficits).
+
 ## Coverage note
 
 196 publications exceeds the wiki's typical 5–15-page-per-ingest scope. This first ingest pass covers the highest-citation records across the four themes above (roughly the top 25 records by `times_cited`); the remaining corpus — particularly lower-citation and more recent (2020+) records — is a target for follow-on ingest passes. Do not treat the four theme pages as an exhaustive summary of all 196 records.
 
-See also: [SHANK2](SHANK2), [SHANK2-Related-Neurodevelopmental-Disorder](SHANK2-Related-Neurodevelopmental-Disorder), [SHANK2-Human-Genetics-CNV](SHANK2-Human-Genetics-CNV), [Shank2-Mutant-Mouse-Models](Shank2-Mutant-Mouse-Models), [SHANK-Synaptic-Scaffolding](SHANK-Synaptic-Scaffolding), [SHANK-Family-Neuropsychiatric-Spectrum](SHANK-Family-Neuropsychiatric-Spectrum)
+See also: [SHANK2](SHANK2), [SHANK2-Related-Neurodevelopmental-Disorder](SHANK2-Related-Neurodevelopmental-Disorder), [SHANK2-Human-Genetics-CNV](SHANK2-Human-Genetics-CNV), [Shank2-Mutant-Mouse-Models](Shank2-Mutant-Mouse-Models), [SHANK-Synaptic-Scaffolding](SHANK-Synaptic-Scaffolding), [SHANK-Family-Neuropsychiatric-Spectrum](SHANK-Family-Neuropsychiatric-Spectrum), [NMDA-Receptor-Mediated-Rescue](NMDA-Receptor-Mediated-Rescue)

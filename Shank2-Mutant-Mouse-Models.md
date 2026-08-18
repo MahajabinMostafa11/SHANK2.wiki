@@ -2,10 +2,10 @@
 type: concept
 up: "[[SHANK2]]"
 source: "[[Publications-Corpus-SHANK2]]"
-related: ["[[SHANK-Synaptic-Scaffolding]]", "[[SHANK2-Related-Neurodevelopmental-Disorder]]"]
+related: ["[[SHANK-Synaptic-Scaffolding]]", "[[SHANK2-Related-Neurodevelopmental-Disorder]]", "[[NMDA-Receptor-Mediated-Rescue]]"]
 tags: [mouse-model, behavior, autism]
 created: "2026-08-18"
-timestamp: "2026-08-18T11:31:15Z"
+timestamp: "2026-08-18T11:52:55Z"
 ---
 
 # Shank2-Mutant Mouse Models
@@ -17,7 +17,7 @@ Behavioral, synaptic, and circuit phenotypes reported in Shank2/ProSAP1-deficien
 Two independent 2012 Shank2(-/-)/ProSAP1(-/-) mouse lines established the founding behavioral phenotypes:
 
 - Autistic-like behaviors and hyperactivity, including deficits in reciprocal social interaction and repetitive behavior, in mice lacking ProSAP1/Shank2 (Autistic-like behaviours and hyperactivity in mice lacking ProSAP1/Shank2, 2012, DOI:10.1038/nature11015, PMID:22699619).
-- Autistic-like social-behavior deficits that were pharmacologically **rescued by restoring NMDA receptor function**, linking the SHANK2 postsynaptic scaffold to glutamatergic signaling as a mechanistic and potential therapeutic target (Autistic-like social behaviour in Shank2-mutant mice improved by restoring NMDA receptor function, 2012, DOI:10.1038/nature11208, PMID:22699620).
+- Autistic-like social-behavior deficits that were pharmacologically **rescued by restoring NMDA receptor function**, linking the SHANK2 postsynaptic scaffold to glutamatergic signaling as a mechanistic and potential therapeutic target — see [[NMDA-Receptor-Mediated-Rescue]] (Autistic-like social behaviour in Shank2-mutant mice improved by restoring NMDA receptor function, 2012, DOI:10.1038/nature11208, PMID:22699620).
 
 A synthesis of Shank1/2/3 mouse mutants situates these Shank2-specific findings within the broader SHANK-family modeling effort, framing synaptic dysfunction as a general hypothesis for ASD pathophysiology (Modeling autism by SHANK gene mutations in mice, 2013, DOI:10.1016/j.neuron.2013.03.016, PMID:23583105).
 
@@ -34,6 +34,6 @@ ProSAP1/Shank2(-/-) mice show quantitative and structural abnormalities in ultra
 
 ## Zinc-pathway rescue
 
-Trans-synaptic zinc mobilization (via the zinc chelator/ionophore clioquinol) rapidly rescued social-interaction deficits in Shank2-deficient mice through NMDA-receptor activation — connecting the behavioral mouse-model literature to the zinc-dependent scaffold-assembly mechanism covered in [[SHANK-Synaptic-Scaffolding]] (Trans-synaptic zinc mobilization improves social interaction in two mouse models of autism through NMDAR activation, 2015, DOI:10.1038/ncomms8168, PMID:25981743).
+Trans-synaptic zinc mobilization (via the zinc chelator/ionophore clioquinol) rapidly rescued social-interaction deficits in Shank2-deficient mice through NMDA-receptor activation — connecting the behavioral mouse-model literature to both the zinc-dependent scaffold-assembly mechanism covered in [[SHANK-Synaptic-Scaffolding]] and the broader [[NMDA-Receptor-Mediated-Rescue]] mechanism (Trans-synaptic zinc mobilization improves social interaction in two mouse models of autism through NMDAR activation, 2015, DOI:10.1038/ncomms8168, PMID:25981743).
 
-See also: [SHANK2](SHANK2), [SHANK-Synaptic-Scaffolding](SHANK-Synaptic-Scaffolding), [SHANK2-Related-Neurodevelopmental-Disorder](SHANK2-Related-Neurodevelopmental-Disorder), [Publications-Corpus-SHANK2](Publications-Corpus-SHANK2)
+See also: [SHANK2](SHANK2), [SHANK-Synaptic-Scaffolding](SHANK-Synaptic-Scaffolding), [SHANK2-Related-Neurodevelopmental-Disorder](SHANK2-Related-Neurodevelopmental-Disorder), [NMDA-Receptor-Mediated-Rescue](NMDA-Receptor-Mediated-Rescue), [Publications-Corpus-SHANK2](Publications-Corpus-SHANK2)
