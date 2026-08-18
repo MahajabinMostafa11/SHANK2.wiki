@@ -46,12 +46,17 @@ tags: [topic-a, topic-b]
 **Required fields**:
 - `type:` — what kind of page this is (use `untyped` if unsure)
 - `up:` — parent page in the hierarchy (usually a category page or index)
+- `created:` — original creation date (`YYYY-MM-DD`). Set once, on the page's first commit. **Never updated** afterward, even when the page is substantively revised.
+- `timestamp:` — OKF-conformant edit-tracking field (`YYYY-MM-DDTHH:MM:SSZ`, real UTC time via `date -u +%Y-%m-%dT%H:%M:%SZ`). Updated on every substantive edit to the page. This is the **only** edit-tracking field — there is no separate `modified:` field, per the Google Cloud Open Knowledge Format spec (June 2026).
 
 **Optional typed edges** (add when the relationship is clear):
 - `source:` — literature or raw source this page summarizes
 - `extends:` — concept or page this builds upon
 - `supports:` / `criticizes:` — claim or page this provides evidence for or against
 - `related:` — lateral connection (prefer specific edges above when possible)
+
+**Optional grounding field**:
+- `mondo:` — MONDO disease ontology id (e.g. `"MONDO:0013265"`) grounding the page's subject in the Mondo Disease Ontology. Single value (not a list) on `Home_SHANK2.md`, since this wiki covers one gene-disease relationship. Verify any `mondo:` id against the Monarch API (`https://api-v3.monarchinitiative.org`) before writing it — confirm the id is not deprecated and its OMIM cross-reference (if any) is exact — rather than trusting a remembered or asserted id.
 
 **Rules**:
 - Every page gets frontmatter — no exceptions
@@ -206,7 +211,7 @@ When new sources, experiments, or milestones arrive:
 
 1. Read the source material
 2. Discuss key takeaways with the user
-3. Create new pages or update existing ones (with frontmatter)
+3. Create new pages or update existing ones (with frontmatter). New pages get `created:` and `timestamp:` set to the same real UTC-derived values at creation. Edits to existing pages update `timestamp:` only — `created:` never changes.
 4. Update cross-references on all affected pages
 5. Update `index_SHANK2.md`
 6. Append to `log_SHANK2.md`
