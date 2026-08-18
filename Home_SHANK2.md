@@ -1,6 +1,9 @@
 ---
 type: index
 up: "[[WIKI-INDEX]]"
+mondo: "MONDO:0013265"
+created: "2026-08-18"
+timestamp: "2026-08-18T11:26:16Z"
 ---
 
 # SHANK2
