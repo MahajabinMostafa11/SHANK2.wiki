@@ -2,7 +2,7 @@
 type: index
 up: "[[Home_SHANK2]]"
 created: "2026-08-18"
-timestamp: "2026-08-18T11:52:55Z"
+timestamp: "2026-08-18T12:18:55Z"
 ---
 
 # Index — SHANK2
@@ -28,5 +28,6 @@ Catalog of all wiki pages, organized by category.
 - [SHANK / ProSAP Synaptic Scaffolding](SHANK-Synaptic-Scaffolding) — Molecular mechanism, zinc dependence
 - [SHANK Family in the Broader Neuropsychiatric Spectrum](SHANK-Family-Neuropsychiatric-Spectrum) — SHANK1/3 comparisons, psychosis/bipolar cross-disorder findings
 - [NMDA-Receptor-Mediated Rescue](NMDA-Receptor-Mediated-Rescue) — Cross-cutting mechanism: pharmacological NMDAR restoration rescues Shank2-mutant social-behavior deficits
+- [SHANK-Family Developmental and Epigenetic Regulation](SHANK-Family-Developmental-Regulation) — Cross-cutting mechanism: DNA methylation, sex hormones, and prenatal exposure regulating SHANK gene expression
 
 <!-- Add pages here as the wiki grows -->

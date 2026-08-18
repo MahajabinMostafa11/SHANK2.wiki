@@ -5,7 +5,7 @@ source: "[[Publications-Corpus-SHANK2]]"
 related: ["[[SHANK2-Related-Neurodevelopmental-Disorder]]", "[[SHANK-Family-Neuropsychiatric-Spectrum]]"]
 tags: [human-genetics, copy-number-variation, sequencing]
 created: "2026-08-18"
-timestamp: "2026-08-18T11:31:15Z"
+timestamp: "2026-08-18T12:18:55Z"
 ---
 
 # SHANK2 Human Genetics and Copy-Number Variation
@@ -27,5 +27,13 @@ A meta-analysis and new screen of SHANK copy-number and coding-sequence variants
 
 - Breakpoint mapping by next-generation sequencing in patients with apparently balanced chromosomal rearrangements identified causative gene disruptions, demonstrating NGS breakpoint cloning as an alternative to FISH/Southern blot for cryptic SHANK2 disruption (Breakpoint mapping by next generation sequencing reveals causative gene disruption in patients carrying apparently balanced chromosome rearrangements with intellectual deficiency and/or congenital malformations, 2013, DOI:10.1136/jmedgenet-2012-101351, PMID:23315544).
 - Whole-genome sequencing of 90 individuals across 9 multiplex psychosis families identified SHANK2 and SMARCA1 mutations segregating with illness, extending the SHANK2 mutational spectrum beyond ASD into familial psychotic illness (Whole-genome sequencing in multiplex families with psychoses reveals mutations in the SHANK2 and SMARCA1 genes segregating with illness, 2016, DOI:10.1038/mp.2016.24, PMID:27001614).
+
+## Digenic / epistatic case report
+
+A boy with severe intellectual disability, behavioral anomalies, and language impairment carried a balanced de novo triple chromosomal translocation disrupting SHANK2 at the 11q13.3 breakpoint; the same patient also carried a co-occurring disruption implicating CHRNA7, supporting a model of genetic epistasis between the two loci rather than either alone fully explaining the phenotype (Dysfunction of SHANK2 and CHRNA7 in a patient with intellectual disability and language impairment supports genetic epistasis of the two loci, 2013, DOI:10.1111/cge.12105, PMID:23350639). This is a concrete single-patient instance of the "multiple hit model" pattern described above, and connects to the broader cross-disorder pleiotropy discussed in [[SHANK-Family-Neuropsychiatric-Spectrum]].
+
+## Targeted panel sequencing
+
+A 358-gene targeted resequencing panel (111 syndromic, 247 nonsyndromic ASD candidate genes, including SHANK2) applied to a Chinese cohort of 539 ASD cases and 512 controls found ASD cases carry significantly more ultra-rare functional variants than controls across the panel, with diagnostic yield and genotype-phenotype correlations reported for a subset of syndromic and nonsyndromic genes — extending the SHANK2 mutational-spectrum evidence base to a non-European cohort (Targeted resequencing of 358 candidate genes for autism spectrum disorder in a Chinese cohort reveals diagnostic potential and genotype-phenotype correlations, 2019, DOI:10.1002/humu.23724, PMID:30763456).
 
 See also: [SHANK2](SHANK2), [SHANK2-Related-Neurodevelopmental-Disorder](SHANK2-Related-Neurodevelopmental-Disorder), [Publications-Corpus-SHANK2](Publications-Corpus-SHANK2), [SHANK-Family-Neuropsychiatric-Spectrum](SHANK-Family-Neuropsychiatric-Spectrum)

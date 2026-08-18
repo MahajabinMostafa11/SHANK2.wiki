@@ -1,10 +1,10 @@
 ---
 type: source-summary
 up: "[[Home_SHANK2]]"
-related: ["[[SHANK2]]", "[[SHANK2-Related-Neurodevelopmental-Disorder]]", "[[NMDA-Receptor-Mediated-Rescue]]"]
+related: ["[[SHANK2]]", "[[SHANK2-Related-Neurodevelopmental-Disorder]]", "[[NMDA-Receptor-Mediated-Rescue]]", "[[SHANK-Family-Developmental-Regulation]]"]
 tags: [corpus, literature, bibliometrics]
 created: "2026-08-18"
-timestamp: "2026-08-18T11:52:55Z"
+timestamp: "2026-08-18T12:18:55Z"
 ---
 
 # Publications Corpus — SHANK2
@@ -30,10 +30,10 @@ The corpus's most-cited records cluster into three recurring themes, each broken
 | Molecular mechanism: SHANK/ProSAP postsynaptic scaffold assembly, zinc dependence | [[SHANK-Synaptic-Scaffolding]] | SHANK proteins: roles at the synapse and in autism spectrum disorder, 2017, DOI:10.1038/nrn.2016.183 |
 | Broader SHANK1/2/3 neuropsychiatric genetics context | [[SHANK-Family-Neuropsychiatric-Spectrum]] | The emerging role of SHANK genes in neuropsychiatric disorders, 2014, DOI:10.1002/dneu.22128 |
 
-A cross-cutting mechanism spanning the mouse-model and scaffolding themes has its own page: [[NMDA-Receptor-Mediated-Rescue]] (pharmacological restoration of NMDA receptor function rescues Shank2-mutant social-behavior deficits).
+Two cross-cutting pages span multiple themes: [[NMDA-Receptor-Mediated-Rescue]] (pharmacological restoration of NMDA receptor function rescues Shank2-mutant social-behavior deficits — spans mouse models and scaffolding) and [[SHANK-Family-Developmental-Regulation]] (epigenetic, hormonal, and prenatal-environmental regulation of SHANK gene expression — spans scaffolding and family/psychiatric context).
 
 ## Coverage note
 
-196 publications exceeds the wiki's typical 5–15-page-per-ingest scope. This first ingest pass covers the highest-citation records across the four themes above (roughly the top 25 records by `times_cited`); the remaining corpus — particularly lower-citation and more recent (2020+) records — is a target for follow-on ingest passes. Do not treat the four theme pages as an exhaustive summary of all 196 records.
+196 publications exceeds the wiki's typical 5–15-page-per-ingest scope, so ingest is proceeding in passes. As of the second pass (2026-08-18), 58 of 196 records (~30%) are cited across the six theme pages, up from ~25 (~13%) after the first pass. The second pass added: cell-type-specific/conditional Shank2 circuit studies, additional behavioral-phenotype domains (pain, social dominance, hippocampal spatial memory), a rat model, cross-model review syntheses, behavioral-methodology papers, SHANK1-specific behavioral phenotyping, schizophrenia/bipolar/depression genetic and mouse-model evidence, a digenic SHANK2/CHRNA7 case, a non-European targeted-resequencing cohort, additional zinc/AMPAR/spine-morphology mechanism papers, and SHANK gene-expression regulation (new [[SHANK-Family-Developmental-Regulation]] page). Remaining gaps: the corpus's growth years (2018-2026 alone account for over half of all 196 records) are still only partially covered, and no page yet addresses purely methodological/technical papers unrelated to the six themes above, if any exist. Do not treat the six theme pages as an exhaustive summary of all 196 records.
 
-See also: [SHANK2](SHANK2), [SHANK2-Related-Neurodevelopmental-Disorder](SHANK2-Related-Neurodevelopmental-Disorder), [SHANK2-Human-Genetics-CNV](SHANK2-Human-Genetics-CNV), [Shank2-Mutant-Mouse-Models](Shank2-Mutant-Mouse-Models), [SHANK-Synaptic-Scaffolding](SHANK-Synaptic-Scaffolding), [SHANK-Family-Neuropsychiatric-Spectrum](SHANK-Family-Neuropsychiatric-Spectrum), [NMDA-Receptor-Mediated-Rescue](NMDA-Receptor-Mediated-Rescue)
+See also: [SHANK2](SHANK2), [SHANK2-Related-Neurodevelopmental-Disorder](SHANK2-Related-Neurodevelopmental-Disorder), [SHANK2-Human-Genetics-CNV](SHANK2-Human-Genetics-CNV), [Shank2-Mutant-Mouse-Models](Shank2-Mutant-Mouse-Models), [SHANK-Synaptic-Scaffolding](SHANK-Synaptic-Scaffolding), [SHANK-Family-Neuropsychiatric-Spectrum](SHANK-Family-Neuropsychiatric-Spectrum), [NMDA-Receptor-Mediated-Rescue](NMDA-Receptor-Mediated-Rescue), [SHANK-Family-Developmental-Regulation](SHANK-Family-Developmental-Regulation)
