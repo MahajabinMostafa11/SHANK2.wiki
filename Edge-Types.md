@@ -2,6 +2,8 @@
 type: index
 up: "[[SCHEMA_SHANK2]]"
 tags: [conventions, vocabulary, kg]
+created: "2026-08-18"
+timestamp: "2026-08-18T11:31:15Z"
 ---
 
 # Edge Types

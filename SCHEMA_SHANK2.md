@@ -1,6 +1,8 @@
 ---
 type: reference
 up: "[[Home_SHANK2]]"
+created: "2026-08-18"
+timestamp: "2026-08-18T11:31:15Z"
 ---
 
 # Wiki Schema — SHANK2

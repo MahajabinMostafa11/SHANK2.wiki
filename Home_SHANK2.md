@@ -3,7 +3,7 @@ type: index
 up: "[[WIKI-INDEX]]"
 mondo: "MONDO:0013265"
 created: "2026-08-18"
-timestamp: "2026-08-18T11:26:16Z"
+timestamp: "2026-08-18T11:31:15Z"
 ---
 
 # SHANK2
@@ -17,12 +17,14 @@ Welcome to the project wiki. This is an LLM-maintained knowledge base that grows
 
 ## Categories
 
-<!-- As top-level categories emerge in index_SHANK2.md, mirror their
-     headers here with 1-3 representative links per category. This is a
-     curated human-facing nav surface, not a comprehensive catalog —
-     leave that to the Index. -->
+**Gene / Disease**
+- [SHANK2](SHANK2) — the gene
+- [SHANK2-Related Neurodevelopmental Disorder](SHANK2-Related-Neurodevelopmental-Disorder) — MONDO:0013265 / OMIM:613436
 
-*No categories yet. Add them here as the wiki grows.*
+**Literature**
+- [Publications Corpus — SHANK2](Publications-Corpus-SHANK2) — 196-publication source corpus
+- [Shank2-Mutant Mouse Models](Shank2-Mutant-Mouse-Models) — behavioral and circuit evidence
+- [SHANK / ProSAP Synaptic Scaffolding](SHANK-Synaptic-Scaffolding) — molecular mechanism
 
 ## Getting Started
 
